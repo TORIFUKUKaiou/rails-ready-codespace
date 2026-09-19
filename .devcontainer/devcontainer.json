@@ -1,0 +1,27 @@
+{
+  "name": "Rails 8.0.2.1 Ready",
+  "build": {
+    "dockerfile": "Dockerfile"
+  },
+  "workspaceMount": "source=${localWorkspaceFolder},target=/home/vscode/content,type=bind",
+  "workspaceFolder": "/home/vscode",
+  "customizations": {
+    "vscode": {
+      "settings": {
+        "terminal.integrated.hideOnStartup": "never",
+        "terminal.integrated.defaultProfile.linux": "bash",
+        "terminal.integrated.cwd": "/home/vscode"
+      }
+    }
+  },
+  "forwardPorts": [
+    3000
+  ],
+  "portsAttributes": {
+    "3000": {
+      "label": "Rails server",
+      "onAutoForward": "openPreview"
+    }
+  },
+  "remoteUser": "vscode"
+}
