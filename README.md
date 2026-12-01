@@ -1,18 +1,20 @@
 # Rails Ready Codespace
 
-Ruby 3.2・Rails 8.0.2.1・SQLiteを用意した、Rails学習用の開発環境です。
+Ubuntu 24.04 LTS に Ruby 3.4.13・Rails 8.1.4.1・SQLite を用意した、Rails 学習用の開発環境です。
 
 GitHubへの公開後、リポジトリの **Code → Codespaces → Create codespace on main** から起動できます。ローカルでは、VS CodeのDev Containers拡張機能でこのフォルダを開いてください。
 
 ターミナルの開始位置は `/home/vscode` です。次のコマンドで環境を確認できます。
 
 ```bash
+whoami
+pwd
 ruby -v
 rails -v
 sqlite3 --version
 ```
 
-それぞれのバージョンが表示され、Railsが `Rails 8.0.2.1` なら準備完了です。
+ユーザーが `vscode`、作業場所が `/home/vscode`、Ruby の表示が `ruby 3.4.13` で始まることを確認します。Rails が `Rails 8.1.4.1`、SQLite がバージョン番号を表示すれば準備完了です。
 
 アプリ作成は教材に沿って `rails new` から行います。アプリやDBは事前に用意していません。
 
