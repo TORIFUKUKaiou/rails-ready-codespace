@@ -1,5 +1,5 @@
 {
-  "name": "Rails 8.0.2.1 Ready",
+  "name": "Rails 8.1.4.1 Ready",
   "build": {
     "dockerfile": "Dockerfile"
   },
